@@ -1,0 +1,16 @@
+# CLion 项目配置
+.idea/
+
+# CMake 编译输出
+build/
+cmake-build-*/
+out/
+
+# 编译生成的文件
+*.exe
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
